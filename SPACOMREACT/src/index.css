@@ -1,0 +1,96 @@
+:root {
+  font-family: Arial,sans-serif;
+  color: #1f2937;
+  background:#f8dfc1;
+  line-height: 1.5;
+
+}
+
+*{
+  /* box-sizing: border-box; */
+}
+
+body {
+  margin:0;
+  padding: 0;
+}
+
+#root {
+  /* min-height: 100vh; */
+}
+
+.app-shell{
+  min-height: 100vh; 
+}
+
+.topbar {
+  background: #d6a76e;
+  color: #ffffff;
+  padding: 24px;
+}
+
+.topbar h1{
+  margin: 0 0 16px;
+  font-size: 5.0rem;
+  font-family: Helvetica;
+
+}
+
+.menu {
+  display:flex;
+  gap:12px;
+  flex-wrap: row;
+  text-align: center;
+
+}
+
+.menu1 {
+  display:flex;
+  gap:12px;
+  flex-wrap: wrap;
+
+}
+
+.menu2 {
+  display:flex;
+  gap:12px;
+  flex-wrap: wrap;
+
+}
+.menu3 {
+  display:flex;
+  gap:12px;
+  flex-wrap: wrap;
+
+}
+.menu4 {
+  display:flex;
+  gap:12px;
+  flex-wrap: wrap;
+
+}
+
+.menu a{
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 14px;
+  border:1px solid rgba (255, 255, 255, 0.25);
+  border-radius: 8px;
+}
+
+.menu a:hover{
+  background: rgba (255, 255, 255, 0.12);
+}
+
+.content {
+  padding:24px;
+}
+
+.logo{
+  text-align: center;
+}
+
+.abas{
+  text-align: center;
+}
+
